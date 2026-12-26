@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-bench-arena"
+version = "1.0.0"
+description = "Offline-first coding agent tournaments with isolated checks and replayable baselines"
+readme = "README.md"
+authors = [{name = "Cody Wong"}]
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+agent-bench-arena = "agent_bench_arena.__main__:main"
+
+[tool.setuptools]
+packages = ["agent_bench_arena"]
+
+[tool.setuptools.package-data]
+agent_bench_arena = ["report.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100

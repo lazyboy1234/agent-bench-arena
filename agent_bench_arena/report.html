@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Agent Bench Arena | $label</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#152837;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:32px 24px 64px}
+header{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.compact{display:none}
+h1,h2{letter-spacing:-.035em;margin:0;font-size:24px}
+h2{margin-top:34px;font-size:22px}
+header span,small,p,output{color:#455770}
+small{display:block;overflow-wrap:anywhere;font-size:13px}
+svg{width:100%;height:auto;display:block;min-width:750px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap}
+td,th{padding:12px 16px;text-align:right;border-bottom:1px solid #d9dfe6}
+th:first-child{text-align:left;padding-left:0}
+thead th,label{font-weight:600;color:#455770;font-size:14px}
+th small{display:inline;font-weight:400}
+p{margin:12px 0;font-size:15px}
+form{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:16px 0}
+label{flex:1 1 160px;max-width:100%}
+select{display:block;font:inherit;padding:9px;width:100%;margin-top:4px;background:#fff;color:#152837;border:1px solid #8797a6;border-radius:6px}
+:focus-visible{outline:3px solid #4764cc;outline-offset:1px}
+output{display:block;margin:12px 0;font-size:14px}
+details{border-top:1px solid #d9dfe6;overflow-wrap:anywhere}
+summary{display:grid;align-items:center;cursor:pointer;grid-template-columns:1.1fr 1.4fr .8fr 1fr;gap:12px;padding:16px 4px;font-size:15px}
+summary:hover,details[open]{background:#f7f9fb}
+summary strong:before{content:"+";display:inline-block;width:20px;color:#456}
+details[open] summary strong:before{content:"−"}
+details div{padding:0 24px 18px}
+li{padding-bottom:6px}
+.status{font-weight:600;color:#08775d}
+[data-status=recovered] .status{color:#3856bd}
+[data-status=unsolved] .status{color:#8d4520}
+footer{margin-top:32px}
+@media(max-width:850px){
+ header{position:static;width:auto;height:auto;clip-path:none;margin-bottom:16px}
+ .desktop{display:none}.compact{display:block}
+ article{background:#f7f9fb;margin:10px 0;padding:14px;border-radius:10px;display:grid;grid-template-columns:1fr auto;column-gap:10px;overflow-wrap:anywhere}
+ article small,.tiles{grid-column:1/-1}
+ .tiles,.legend{display:flex;gap:4px;align-items:center}
+ .tiles{margin:10px 0}
+ i{background:#d9dfe6;display:inline-block;flex:1;height:18px;border-radius:3px}
+ i[data-type="first check"]{background:#08775d}
+ i[data-type="recovered"]{background:#4764cc}
+ .legend{font-size:13px;flex-wrap:wrap}
+ .legend i{flex:0 0 12px;height:12px}
+ .legend i:not(:first-child){margin-left:8px}
+ .compact p{font-size:13px;margin:8px 0}
+}
+@media(max-width:700px){
+ main{padding:16px}summary{grid-template-columns:1fr 1fr;gap:5px;font-size:14px}
+ details div{padding:0 12px 12px}label{flex-basis:130px}
+}
+</style>
+<main>
+<header><h1>Agent Bench Arena</h1><span>$label</span></header>
+<section class="compact" aria-label="Leaderboard">
+<div class="legend"><i data-type="first check"></i>First check<i data-type="recovered"></i>Recovered<i></i>Unsolved</div>
+$compact
+<p>Tokens: input / cached / output.</p>
+</section>
+<section class="desktop" aria-label="Leaderboard">
+<div class="scroll" tabindex="0" aria-label="Task outcome chart">$chart</div>
+<h2>Run costs</h2>
+<div class="scroll" tabindex="0" aria-label="Run costs">
+<table><thead><tr><th>Agent</th><th>Pass rate</th><th>Steps</th><th>Total ms</th><th>Input / cached / output</th><th>Tokens / solve</th></tr></thead>
+<tbody>$table</tbody></table>
+</div>
+</section>
+<p>Cached tokens are included in input. Missing usage is n/a. Offline policies make no model calls. Wall time includes setup, agent calls and checks on this machine.</p>
+<h2>Inspect a task</h2>
+<form>
+<label>Agent<select id="agent"><option value="">All agents</option>$agents</select></label>
+<label>Category<select id="category"><option value="">All categories</option>$categories</select></label>
+<label>Outcome<select id="status"><option value="">All outcomes</option><option>first check</option><option>recovered</option><option>unsolved</option></select></label>
+<label>Order<select id="sort"><option value="">Run order</option><option value="time">Slowest first</option></select></label>
+</form>
+<output id="count" aria-live="polite"></output>
+<section id="runs" aria-label="Task results">$cards</section>
+<footer><small>Receipt SHA-256: $digest</small></footer>
+</main>
+<script>
+"use strict";
+const list = document.getElementById("runs");
+const rows = Array.from(list.querySelectorAll("details"));
+const choice = id => document.getElementById(id).value;
+function update() {
+  const sorted = rows.slice();
+  if (choice("sort")) sorted.sort((a,b) => Number(b.dataset.time) - Number(a.dataset.time));
+  let count = 0;
+  for (const row of sorted) {
+    row.hidden = ["agent","category","status"].some(k => choice(k) && choice(k) !== row.dataset[k]);
+    if (!row.hidden) count++;
+    list.appendChild(row);
+  }
+  document.getElementById("count").textContent = count + " of " + rows.length + " runs";
+}
+document.querySelector("form").addEventListener("change", update);
+update();
+</script>
+</html>

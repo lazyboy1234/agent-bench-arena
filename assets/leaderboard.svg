@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" width="1040" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Agent Bench Arena: Deterministic offline baselines</title>
+<desc id="desc">One tile per task. Green passed on the first check, blue passed on retry, gray did not pass. OracleReferenceAgent solved 12 of 12. IterativeRepairAgent solved 11 of 12. NaiveSingleShot solved 5 of 12.</desc>
+<rect width="1040" height="390" rx="16" fill="#f7f9fb"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#152837">
+<text x="32" y="43" font-size="26" font-weight="700" fill="#152837" text-anchor="start">Agent Bench Arena</text>
+<text x="32" y="69" font-size="17" font-weight="400" fill="#455770" text-anchor="start">Deterministic offline baselines</text>
+<rect x="570" y="43" width="15" height="15" rx="3" fill="#08775d"/>
+<text x="593" y="56" font-size="16" font-weight="400" fill="#152837" text-anchor="start">First check</text>
+<rect x="721" y="43" width="15" height="15" rx="3" fill="#4764cc"/>
+<text x="744" y="56" font-size="16" font-weight="400" fill="#152837" text-anchor="start">Recovered</text>
+<rect x="868" y="43" width="15" height="15" rx="3" fill="#d9dfe6"/>
+<text x="891" y="56" font-size="16" font-weight="400" fill="#152837" text-anchor="start">Unsolved</text>
+<text x="32" y="112" font-size="13" font-weight="700" fill="#526477" text-anchor="start">AGENT</text>
+<text x="310" y="112" font-size="13" font-weight="700" fill="#526477" text-anchor="start">TASK OUTCOMES</text>
+<text x="769" y="112" font-size="13" font-weight="700" fill="#526477" text-anchor="middle">SOLVED</text>
+<text x="868" y="112" font-size="13" font-weight="700" fill="#526477" text-anchor="middle">REPAIRS</text>
+<text x="970" y="112" font-size="13" font-weight="700" fill="#526477" text-anchor="middle">STEPS</text>
+<path d="M32 128H1008" stroke="#d9dfe6"/>
+<text x="32" y="170" font-size="18" font-weight="600" fill="#152837" text-anchor="start">OracleReferenceAgent</text>
+<rect x="310.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / tail-lines: first check</title></rect>
+<rect x="344.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / csv-column: first check</title></rect>
+<rect x="378.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / log-count: first check</title></rect>
+<rect x="412.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / atomic-add: first check</title></rect>
+<rect x="446.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / bounded-map: first check</title></rect>
+<rect x="480.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / single-flight: first check</title></rect>
+<rect x="514.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / user-record: first check</title></rect>
+<rect x="548.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / active-email: first check</title></rect>
+<rect x="582.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / ledger-constraints: first check</title></rect>
+<rect x="616.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / first-pair: first check</title></rect>
+<rect x="650.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / window-max: first check</title></rect>
+<rect x="684.00" y="149" width="29.00" height="30" rx="4" fill="#08775d"><title>OracleReferenceAgent / range-totals: first check</title></rect>
+<text x="769" y="170" font-size="20" font-weight="700" fill="#152837" text-anchor="middle">12/12</text>
+<text x="868" y="170" font-size="18" font-weight="400" fill="#152837" text-anchor="middle">n/a</text>
+<text x="970" y="170" font-size="18" font-weight="400" fill="#152837" text-anchor="middle">36</text>
+<path d="M32 200H1008" stroke="#d9dfe6"/>
+<text x="32" y="242" font-size="18" font-weight="600" fill="#152837" text-anchor="start">IterativeRepairAgent</text>
+<rect x="310.00" y="221" width="29.00" height="30" rx="4" fill="#4764cc"><title>IterativeRepairAgent / tail-lines: recovered</title></rect>
+<rect x="344.00" y="221" width="29.00" height="30" rx="4" fill="#08775d"><title>IterativeRepairAgent / csv-column: first check</title></rect>
+<rect x="378.00" y="221" width="29.00" height="30" rx="4" fill="#08775d"><title>IterativeRepairAgent / log-count: first check</title></rect>
+<rect x="412.00" y="221" width="29.00" height="30" rx="4" fill="#08775d"><title>IterativeRepairAgent / atomic-add: first check</title></rect>
+<rect x="446.00" y="221" width="29.00" height="30" rx="4" fill="#4764cc"><title>IterativeRepairAgent / bounded-map: recovered</title></rect>
+<rect x="480.00" y="221" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>IterativeRepairAgent / single-flight: unsolved</title></rect>
+<rect x="514.00" y="221" width="29.00" height="30" rx="4" fill="#4764cc"><title>IterativeRepairAgent / user-record: recovered</title></rect>
+<rect x="548.00" y="221" width="29.00" height="30" rx="4" fill="#4764cc"><title>IterativeRepairAgent / active-email: recovered</title></rect>
+<rect x="582.00" y="221" width="29.00" height="30" rx="4" fill="#4764cc"><title>IterativeRepairAgent / ledger-constraints: recovered</title></rect>
+<rect x="616.00" y="221" width="29.00" height="30" rx="4" fill="#4764cc"><title>IterativeRepairAgent / first-pair: recovered</title></rect>
+<rect x="650.00" y="221" width="29.00" height="30" rx="4" fill="#08775d"><title>IterativeRepairAgent / window-max: first check</title></rect>
+<rect x="684.00" y="221" width="29.00" height="30" rx="4" fill="#08775d"><title>IterativeRepairAgent / range-totals: first check</title></rect>
+<text x="769" y="242" font-size="20" font-weight="700" fill="#152837" text-anchor="middle">11/12</text>
+<text x="868" y="242" font-size="18" font-weight="400" fill="#152837" text-anchor="middle">6/7</text>
+<text x="970" y="242" font-size="18" font-weight="400" fill="#152837" text-anchor="middle">49</text>
+<path d="M32 272H1008" stroke="#d9dfe6"/>
+<text x="32" y="314" font-size="18" font-weight="600" fill="#152837" text-anchor="start">NaiveSingleShot</text>
+<rect x="310.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / tail-lines: unsolved</title></rect>
+<rect x="344.00" y="293" width="29.00" height="30" rx="4" fill="#08775d"><title>NaiveSingleShot / csv-column: first check</title></rect>
+<rect x="378.00" y="293" width="29.00" height="30" rx="4" fill="#08775d"><title>NaiveSingleShot / log-count: first check</title></rect>
+<rect x="412.00" y="293" width="29.00" height="30" rx="4" fill="#08775d"><title>NaiveSingleShot / atomic-add: first check</title></rect>
+<rect x="446.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / bounded-map: unsolved</title></rect>
+<rect x="480.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / single-flight: unsolved</title></rect>
+<rect x="514.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / user-record: unsolved</title></rect>
+<rect x="548.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / active-email: unsolved</title></rect>
+<rect x="582.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / ledger-constraints: unsolved</title></rect>
+<rect x="616.00" y="293" width="29.00" height="30" rx="4" fill="#d9dfe6"><title>NaiveSingleShot / first-pair: unsolved</title></rect>
+<rect x="650.00" y="293" width="29.00" height="30" rx="4" fill="#08775d"><title>NaiveSingleShot / window-max: first check</title></rect>
+<rect x="684.00" y="293" width="29.00" height="30" rx="4" fill="#08775d"><title>NaiveSingleShot / range-totals: first check</title></rect>
+<text x="769" y="314" font-size="20" font-weight="700" fill="#152837" text-anchor="middle">5/12</text>
+<text x="868" y="314" font-size="18" font-weight="400" fill="#152837" text-anchor="middle">0/7</text>
+<text x="970" y="314" font-size="18" font-weight="400" fill="#152837" text-anchor="middle">43</text>
+<text x="32" y="373" font-size="14" font-weight="400" fill="#526477" text-anchor="start">Repairs = recovered tasks / failed first checks</text>
+<text x="1008" y="373" font-size="14" font-weight="400" fill="#526477" text-anchor="end">Suite SHA-256  551818f9a4328443</text>
+</g></svg>

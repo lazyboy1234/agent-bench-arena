@@ -1,0 +1,2018 @@
+{
+  "schema": "agent-bench-arena/v1",
+  "label": "Deterministic offline baselines",
+  "suite_sha256": "551818f9a432844353b807788879d227ca432458051acec87b5eb1ecf8c11d02",
+  "agents": [
+    {
+      "name": "NaiveSingleShot",
+      "kind": "offline"
+    },
+    {
+      "name": "IterativeRepairAgent",
+      "kind": "offline"
+    },
+    {
+      "name": "OracleReferenceAgent",
+      "kind": "offline"
+    }
+  ],
+  "tasks": [
+    "tail-lines",
+    "csv-column",
+    "log-count",
+    "atomic-add",
+    "bounded-map",
+    "single-flight",
+    "user-record",
+    "active-email",
+    "ledger-constraints",
+    "first-pair",
+    "window-max",
+    "range-totals"
+  ],
+  "max_steps": 8,
+  "runs": [
+    {
+      "agent": "NaiveSingleShot",
+      "task": "tail-lines",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "49dcec957da5a02060b0955672634a5e1a7040dbee444baa99b8ae5cce0363c6"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "9a250f88b671b76a09f55e685766fdae835c6bbc986bdd9958d65f9ca5c26121"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "ValueError",
+          "source_sha256": "9a250f88b671b76a09f55e685766fdae835c6bbc986bdd9958d65f9ca5c26121"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "9a250f88b671b76a09f55e685766fdae835c6bbc986bdd9958d65f9ca5c26121"
+        }
+      ],
+      "latency_ns": 54482833,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "3df33363d81eeae3e07a425fc96b9c726826eff15e45debcb3ee9826ffdec0a0"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "csv-column",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "8d9c39e2e140e0b36288040294d07ff753c3f0746566cafd7e1af077479210ea"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "71b0f89e20e235eb429036286b7ca1caaf87bf6e99f810552bdbe104153c337e"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "71b0f89e20e235eb429036286b7ca1caaf87bf6e99f810552bdbe104153c337e"
+        }
+      ],
+      "latency_ns": 42304292,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "d4881a3cb08ab24db9d40d9953e3b59c94d4e5c9b83ae392f18ce5d6c6248296"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "log-count",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "65ceed250b5ff7a6cf9ed318f45f4db4e3f02f4a250d0184c8c892e9cf803836"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "7d8ff32418017052091ab72b597508eaa743d3884ddc4ae9d7798452ecd80e8d"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "7d8ff32418017052091ab72b597508eaa743d3884ddc4ae9d7798452ecd80e8d"
+        }
+      ],
+      "latency_ns": 41260541,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "14539fb0a180826584ba1f9f99906ca21164fc1a4ea99efe00067950d32c25e9"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "atomic-add",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "a42b6b95754eefff7fb803301161ee7e58d0a57461ed9bd07f696605251c6ccb"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "682932055609ca427e24d4ab55e7c5b9096f7556488be7b216d99b3209bde980"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "682932055609ca427e24d4ab55e7c5b9096f7556488be7b216d99b3209bde980"
+        }
+      ],
+      "latency_ns": 40791667,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "29d3e59eb001bd5cfc42a0a46b26aeeb8b648c6ada1aae9fb2dc22c7271be2c2"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "bounded-map",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "2e1ae8173f4e9b29f30e47071e740579352cf773d87299a95013611fd83c3b52"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d55e4d4b82b0115cfce88766d15c4af2f3b9628fd3c0249d76bd4761e2493bac"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "bound concurrency and preserve order",
+          "source_sha256": "d55e4d4b82b0115cfce88766d15c4af2f3b9628fd3c0249d76bd4761e2493bac"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d55e4d4b82b0115cfce88766d15c4af2f3b9628fd3c0249d76bd4761e2493bac"
+        }
+      ],
+      "latency_ns": 48396792,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "2a9922a2ead7296e36d6d89b53968287bdce6666ccf714f5b25ec4094843abd8"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "single-flight",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "b434884ef9e65cf263c92939beb71b6082a701b0e1ff87b8320ca5ed6acb394d"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "85d9ee20472badb782283fba565849abc91dd9bc7a3fd6ce301684b0873f9bff"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "evict successful tasks",
+          "source_sha256": "85d9ee20472badb782283fba565849abc91dd9bc7a3fd6ce301684b0873f9bff"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "85d9ee20472badb782283fba565849abc91dd9bc7a3fd6ce301684b0873f9bff"
+        }
+      ],
+      "latency_ns": 42519584,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "9566e407df62fd40503aee6b79012e61d20ba8c66b6d6a1d78aff40fe4294384"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "user-record",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "55f5507e1f4fd6b1a1dc948c319c2a6743c61f0ca261e9723e913c6033a701e1"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "7cac1ef55a2b8ce39553bb760dcf5391a6eaf1c81566b1400b8173b0e0d5d533"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "enforce positive id, boolean active and nonblank name",
+          "source_sha256": "7cac1ef55a2b8ce39553bb760dcf5391a6eaf1c81566b1400b8173b0e0d5d533"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "7cac1ef55a2b8ce39553bb760dcf5391a6eaf1c81566b1400b8173b0e0d5d533"
+        }
+      ],
+      "latency_ns": 41091666,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "32aef1003db08b08427378379048b557fce7c59dbd329dc0b44d25b4c69cf707"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "active-email",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "14f7bb4aaf5d373b06fddc2a4d0bd5939ab72e9f446b91f3edca5c046fb995c0"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "f5519be0413b07470b39c968ae925f5a227044723e19db8538f8d1bc597d95cc"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "allow archived email",
+          "source_sha256": "f5519be0413b07470b39c968ae925f5a227044723e19db8538f8d1bc597d95cc"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "f5519be0413b07470b39c968ae925f5a227044723e19db8538f8d1bc597d95cc"
+        }
+      ],
+      "latency_ns": 43192208,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "07793852ae7969ac0d1788a2a27474b6863e63e84102d962d5675360d817a5fa"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "ledger-constraints",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "31fc39695e37be253d39c02c26d60954f52f8e143011118447749aa6d9d3d86b"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "ead41af33af705acbaf18eaea8faf66118a9d8996c4e6baa9a2767eccb228b4c"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "integer cents only",
+          "source_sha256": "ead41af33af705acbaf18eaea8faf66118a9d8996c4e6baa9a2767eccb228b4c"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "ead41af33af705acbaf18eaea8faf66118a9d8996c4e6baa9a2767eccb228b4c"
+        }
+      ],
+      "latency_ns": 40390083,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "ce991dc2bf256c48f72a77d3e22decefcff44d94a44ff8a53846bdf7906c4694"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "first-pair",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "6f3314377bbc0836d1653fb0283f10607885c9e394cd2930482bc4329814a30e"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "f0a7deb5155cfdaebe2ed904fd7af03114094f60c6216387628b5045ecb4452f"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "earliest duplicate",
+          "source_sha256": "f0a7deb5155cfdaebe2ed904fd7af03114094f60c6216387628b5045ecb4452f"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "f0a7deb5155cfdaebe2ed904fd7af03114094f60c6216387628b5045ecb4452f"
+        }
+      ],
+      "latency_ns": 41124958,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "0d71a02264d2dfd01620d2b962fd2a1a7f937a222f37851b1a8e68b467990921"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "window-max",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "63ec1509dc8955ab5bd0d8f2b1fc66bd5914efed3d7a27ed9393abc38802e8e1"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "e06a0ace14488d8f10e5bbac271c726ac7a55721563aa61d6c608b23a33920e5"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "e06a0ace14488d8f10e5bbac271c726ac7a55721563aa61d6c608b23a33920e5"
+        }
+      ],
+      "latency_ns": 43278250,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "7b2fc938e4494a6d848267adaa81f71c109922cec46cc77fb9f8e9fcbab3ce4a"
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "task": "range-totals",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d6d483da569bc812335a5d9686a37cb71e857416ac2b459f2a817f7bc5b2f00a"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "009a5102f8d363ac677145a55935ac770019770efc0c091440dc56ddb327239d"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "009a5102f8d363ac677145a55935ac770019770efc0c091440dc56ddb327239d"
+        }
+      ],
+      "latency_ns": 42086625,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "cd9a87c5ecf4667cc2afe578b4df4dc50c44bcdf7a4928a733f85d6b74773282"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "tail-lines",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "49dcec957da5a02060b0955672634a5e1a7040dbee444baa99b8ae5cce0363c6"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "9a250f88b671b76a09f55e685766fdae835c6bbc986bdd9958d65f9ca5c26121"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "ValueError",
+          "source_sha256": "9a250f88b671b76a09f55e685766fdae835c6bbc986bdd9958d65f9ca5c26121"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "6cf01a2de0ac6754495a64525f408f55ede1a3bf8ae8590bf66434c88732949a"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "6cf01a2de0ac6754495a64525f408f55ede1a3bf8ae8590bf66434c88732949a"
+        }
+      ],
+      "latency_ns": 82912000,
+      "steps": 5,
+      "checks": 2,
+      "passed": true,
+      "first_failed": true,
+      "recovered": true,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "b8e6aa448e3269a7e3bfa6882daa3f811285928d389c320c76f7f7b77320045a"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "csv-column",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "8d9c39e2e140e0b36288040294d07ff753c3f0746566cafd7e1af077479210ea"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "71b0f89e20e235eb429036286b7ca1caaf87bf6e99f810552bdbe104153c337e"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "71b0f89e20e235eb429036286b7ca1caaf87bf6e99f810552bdbe104153c337e"
+        }
+      ],
+      "latency_ns": 42856375,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "30d6fea2ae3ffd04a5c45d574845345e6c5840231e420a790e90638338d90707"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "log-count",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "65ceed250b5ff7a6cf9ed318f45f4db4e3f02f4a250d0184c8c892e9cf803836"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "7d8ff32418017052091ab72b597508eaa743d3884ddc4ae9d7798452ecd80e8d"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "7d8ff32418017052091ab72b597508eaa743d3884ddc4ae9d7798452ecd80e8d"
+        }
+      ],
+      "latency_ns": 51497042,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "6b61f8738b77f8c44a04dfd998da1e66fc187a213866bdfaccdd704329e18fd0"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "atomic-add",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "a42b6b95754eefff7fb803301161ee7e58d0a57461ed9bd07f696605251c6ccb"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "682932055609ca427e24d4ab55e7c5b9096f7556488be7b216d99b3209bde980"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "682932055609ca427e24d4ab55e7c5b9096f7556488be7b216d99b3209bde980"
+        }
+      ],
+      "latency_ns": 63271583,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "832606c0835ec9e52c078bdfaf0993e41473311f582dfd75f555944198dea44f"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "bounded-map",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "2e1ae8173f4e9b29f30e47071e740579352cf773d87299a95013611fd83c3b52"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d55e4d4b82b0115cfce88766d15c4af2f3b9628fd3c0249d76bd4761e2493bac"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "bound concurrency and preserve order",
+          "source_sha256": "d55e4d4b82b0115cfce88766d15c4af2f3b9628fd3c0249d76bd4761e2493bac"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "a5199ef59bb93306d9dcfb693fd7e7eae7d02608410c5f05db6fde63dc9f003e"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "a5199ef59bb93306d9dcfb693fd7e7eae7d02608410c5f05db6fde63dc9f003e"
+        }
+      ],
+      "latency_ns": 92926542,
+      "steps": 5,
+      "checks": 2,
+      "passed": true,
+      "first_failed": true,
+      "recovered": true,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "bfcbe4969f9e53417770aa6d54e04251137448cc01d98333361534eb3630bf82"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "single-flight",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "b434884ef9e65cf263c92939beb71b6082a701b0e1ff87b8320ca5ed6acb394d"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "85d9ee20472badb782283fba565849abc91dd9bc7a3fd6ce301684b0873f9bff"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "evict successful tasks",
+          "source_sha256": "85d9ee20472badb782283fba565849abc91dd9bc7a3fd6ce301684b0873f9bff"
+        },
+        {
+          "tool": "stop",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "85d9ee20472badb782283fba565849abc91dd9bc7a3fd6ce301684b0873f9bff"
+        }
+      ],
+      "latency_ns": 48215416,
+      "steps": 4,
+      "checks": 1,
+      "passed": false,
+      "first_failed": true,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "dce0587791f73d03ba9f9fbd3e9d3442d503480342d14f226cad3c6fdfb8add3"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "user-record",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "55f5507e1f4fd6b1a1dc948c319c2a6743c61f0ca261e9723e913c6033a701e1"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "7cac1ef55a2b8ce39553bb760dcf5391a6eaf1c81566b1400b8173b0e0d5d533"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "enforce positive id, boolean active and nonblank name",
+          "source_sha256": "7cac1ef55a2b8ce39553bb760dcf5391a6eaf1c81566b1400b8173b0e0d5d533"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "4d0f6fedc15f25b93f0758fc15b8b6e9616e88f0f447d8c2d57f61188b48ee21"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "4d0f6fedc15f25b93f0758fc15b8b6e9616e88f0f447d8c2d57f61188b48ee21"
+        }
+      ],
+      "latency_ns": 94595750,
+      "steps": 5,
+      "checks": 2,
+      "passed": true,
+      "first_failed": true,
+      "recovered": true,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "e7395367a6ecfe9497ee048c0dd4678953e3d5d8fecdee15c0ad16f38c2c9ca0"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "active-email",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "14f7bb4aaf5d373b06fddc2a4d0bd5939ab72e9f446b91f3edca5c046fb995c0"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "f5519be0413b07470b39c968ae925f5a227044723e19db8538f8d1bc597d95cc"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "allow archived email",
+          "source_sha256": "f5519be0413b07470b39c968ae925f5a227044723e19db8538f8d1bc597d95cc"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "79d9423a18c26d089d094be7078689a91cbcdc9dc61d04275895cc76e3752699"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "79d9423a18c26d089d094be7078689a91cbcdc9dc61d04275895cc76e3752699"
+        }
+      ],
+      "latency_ns": 117583417,
+      "steps": 5,
+      "checks": 2,
+      "passed": true,
+      "first_failed": true,
+      "recovered": true,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "f7eb7d95da0233cbcd51ac00a15f4ba6d3ec0b8259953d3166b38fb6d49c5495"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "ledger-constraints",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "31fc39695e37be253d39c02c26d60954f52f8e143011118447749aa6d9d3d86b"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "ead41af33af705acbaf18eaea8faf66118a9d8996c4e6baa9a2767eccb228b4c"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "integer cents only",
+          "source_sha256": "ead41af33af705acbaf18eaea8faf66118a9d8996c4e6baa9a2767eccb228b4c"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "aa2550392257fc6df988020bc35386ae884239e7888c1b4d4078fb6c535d7347"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "aa2550392257fc6df988020bc35386ae884239e7888c1b4d4078fb6c535d7347"
+        }
+      ],
+      "latency_ns": 92335833,
+      "steps": 5,
+      "checks": 2,
+      "passed": true,
+      "first_failed": true,
+      "recovered": true,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "38ed67e896d9bac2eaaffa9ea39c65927ae111cf731c335777387dd56e522deb"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "first-pair",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "6f3314377bbc0836d1653fb0283f10607885c9e394cd2930482bc4329814a30e"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "f0a7deb5155cfdaebe2ed904fd7af03114094f60c6216387628b5045ecb4452f"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "earliest duplicate",
+          "source_sha256": "f0a7deb5155cfdaebe2ed904fd7af03114094f60c6216387628b5045ecb4452f"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d63cac96eb304c1c51adeb621ca2c75042f26566c0b87a10b12978d6ef602ac3"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "d63cac96eb304c1c51adeb621ca2c75042f26566c0b87a10b12978d6ef602ac3"
+        }
+      ],
+      "latency_ns": 101500292,
+      "steps": 5,
+      "checks": 2,
+      "passed": true,
+      "first_failed": true,
+      "recovered": true,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "9c3614a41552642850dc289254c69c9072b216098dcfefa78fbddb1b2229d224"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "window-max",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "63ec1509dc8955ab5bd0d8f2b1fc66bd5914efed3d7a27ed9393abc38802e8e1"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "e06a0ace14488d8f10e5bbac271c726ac7a55721563aa61d6c608b23a33920e5"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "e06a0ace14488d8f10e5bbac271c726ac7a55721563aa61d6c608b23a33920e5"
+        }
+      ],
+      "latency_ns": 46280083,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "b6bb9135e15acf437a5e5a2aecca78c872ed674b2d56c44af6029dda7c28ca3e"
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "task": "range-totals",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d6d483da569bc812335a5d9686a37cb71e857416ac2b459f2a817f7bc5b2f00a"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "009a5102f8d363ac677145a55935ac770019770efc0c091440dc56ddb327239d"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "009a5102f8d363ac677145a55935ac770019770efc0c091440dc56ddb327239d"
+        }
+      ],
+      "latency_ns": 41180209,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "4333006c8e107c597c47f929b309b42c750b116de5d3fb05ccae5d97c8e91a36"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "tail-lines",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "49dcec957da5a02060b0955672634a5e1a7040dbee444baa99b8ae5cce0363c6"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "6cf01a2de0ac6754495a64525f408f55ede1a3bf8ae8590bf66434c88732949a"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "6cf01a2de0ac6754495a64525f408f55ede1a3bf8ae8590bf66434c88732949a"
+        }
+      ],
+      "latency_ns": 41403583,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "9cd0fd5454dd44c15ee9fa54f2c2977722bc76f9766cc9ecb8b610cf1a7c2346"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "csv-column",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "8d9c39e2e140e0b36288040294d07ff753c3f0746566cafd7e1af077479210ea"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "71b0f89e20e235eb429036286b7ca1caaf87bf6e99f810552bdbe104153c337e"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "71b0f89e20e235eb429036286b7ca1caaf87bf6e99f810552bdbe104153c337e"
+        }
+      ],
+      "latency_ns": 43073416,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "82a94017f771a6a65b944fadc430de5828328c84dbd9d62d2932e9b508732be5"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "log-count",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "65ceed250b5ff7a6cf9ed318f45f4db4e3f02f4a250d0184c8c892e9cf803836"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "7d8ff32418017052091ab72b597508eaa743d3884ddc4ae9d7798452ecd80e8d"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "7d8ff32418017052091ab72b597508eaa743d3884ddc4ae9d7798452ecd80e8d"
+        }
+      ],
+      "latency_ns": 42375375,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "9f4eafeb9eca20b15343a7b47060151f4c757bf1440dafb70f8c669ebb812d08"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "atomic-add",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "a42b6b95754eefff7fb803301161ee7e58d0a57461ed9bd07f696605251c6ccb"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "682932055609ca427e24d4ab55e7c5b9096f7556488be7b216d99b3209bde980"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "682932055609ca427e24d4ab55e7c5b9096f7556488be7b216d99b3209bde980"
+        }
+      ],
+      "latency_ns": 41845042,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "5b2559d9caf2f291cd14b4a2ab53d8ebad2f6eacd08e7d5d10d483b40aae7659"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "bounded-map",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "2e1ae8173f4e9b29f30e47071e740579352cf773d87299a95013611fd83c3b52"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "a5199ef59bb93306d9dcfb693fd7e7eae7d02608410c5f05db6fde63dc9f003e"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "a5199ef59bb93306d9dcfb693fd7e7eae7d02608410c5f05db6fde63dc9f003e"
+        }
+      ],
+      "latency_ns": 40701250,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "3364da0c87defdaac00e113415bd8c4f6677b0b585dfeae25d38b871d634da95"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "single-flight",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "b434884ef9e65cf263c92939beb71b6082a701b0e1ff87b8320ca5ed6acb394d"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "a54bbd679da1a9ce45bd78ef42582ce90ca040b679db527ca6601c761317731a"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "a54bbd679da1a9ce45bd78ef42582ce90ca040b679db527ca6601c761317731a"
+        }
+      ],
+      "latency_ns": 41946292,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "f026278244c2940f6e7e4797ff2d0cfb66631ea4510f0ade71aba130d03b5f8e"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "user-record",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "55f5507e1f4fd6b1a1dc948c319c2a6743c61f0ca261e9723e913c6033a701e1"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "4d0f6fedc15f25b93f0758fc15b8b6e9616e88f0f447d8c2d57f61188b48ee21"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "4d0f6fedc15f25b93f0758fc15b8b6e9616e88f0f447d8c2d57f61188b48ee21"
+        }
+      ],
+      "latency_ns": 40920000,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "7556e594bd9cc102c110c7a5d280b7340cbbd8b7741ebf7255f086e78f693bf2"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "active-email",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "14f7bb4aaf5d373b06fddc2a4d0bd5939ab72e9f446b91f3edca5c046fb995c0"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "79d9423a18c26d089d094be7078689a91cbcdc9dc61d04275895cc76e3752699"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "79d9423a18c26d089d094be7078689a91cbcdc9dc61d04275895cc76e3752699"
+        }
+      ],
+      "latency_ns": 40833667,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "3ec0f1f6111899d4445212be828aa963e481dc5abc9be380daaa2425e86d22ac"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "ledger-constraints",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "31fc39695e37be253d39c02c26d60954f52f8e143011118447749aa6d9d3d86b"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "92d2f1229205421cc94ef21f4e8545715f826f511ea57ff596f6674b9baa67a2"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "92d2f1229205421cc94ef21f4e8545715f826f511ea57ff596f6674b9baa67a2"
+        }
+      ],
+      "latency_ns": 41676292,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "88c485d3d3d74f6604c6051eb1c2b1263ca7df6c03a945d4aff02252235e05cb"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "first-pair",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "6f3314377bbc0836d1653fb0283f10607885c9e394cd2930482bc4329814a30e"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d63cac96eb304c1c51adeb621ca2c75042f26566c0b87a10b12978d6ef602ac3"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "d63cac96eb304c1c51adeb621ca2c75042f26566c0b87a10b12978d6ef602ac3"
+        }
+      ],
+      "latency_ns": 40023375,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "05fcc0b374255f0f7504b3b34c703820e3782142963a0ad245b4cb944b9d87a4"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "window-max",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "63ec1509dc8955ab5bd0d8f2b1fc66bd5914efed3d7a27ed9393abc38802e8e1"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "e06a0ace14488d8f10e5bbac271c726ac7a55721563aa61d6c608b23a33920e5"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "e06a0ace14488d8f10e5bbac271c726ac7a55721563aa61d6c608b23a33920e5"
+        }
+      ],
+      "latency_ns": 42569500,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "5d41696885abcf180eb515636555a329d5728c3b68a66deee6d0a28ec6b845ce"
+    },
+    {
+      "agent": "OracleReferenceAgent",
+      "task": "range-totals",
+      "events": [
+        {
+          "tool": "read",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "d6d483da569bc812335a5d9686a37cb71e857416ac2b459f2a817f7bc5b2f00a"
+        },
+        {
+          "tool": "write",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": null,
+          "source_sha256": "009a5102f8d363ac677145a55935ac770019770efc0c091440dc56ddb327239d"
+        },
+        {
+          "tool": "check",
+          "usage": {
+            "input": 0,
+            "cached": 0,
+            "output": 0
+          },
+          "feedback": "pass",
+          "source_sha256": "009a5102f8d363ac677145a55935ac770019770efc0c091440dc56ddb327239d"
+        }
+      ],
+      "latency_ns": 40520833,
+      "steps": 3,
+      "checks": 1,
+      "passed": true,
+      "first_failed": false,
+      "recovered": false,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "sha256": "090f7515e178289f13ed3ec0400de9c26f744e97376b751f6869e12e3284c6b1"
+    }
+  ],
+  "leaderboard": [
+    {
+      "agent": "OracleReferenceAgent",
+      "tasks": 12,
+      "solved": 12,
+      "pass_rate": 1.0,
+      "first_failed": 0,
+      "recovered": 0,
+      "recovery_rate": null,
+      "steps": 36,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "tokens_per_solve": 0.0,
+      "latency_ns": 497888625
+    },
+    {
+      "agent": "IterativeRepairAgent",
+      "tasks": 12,
+      "solved": 11,
+      "pass_rate": 0.9166666666666666,
+      "first_failed": 7,
+      "recovered": 6,
+      "recovery_rate": 0.8571428571428571,
+      "steps": 49,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "tokens_per_solve": 0.0,
+      "latency_ns": 875154542
+    },
+    {
+      "agent": "NaiveSingleShot",
+      "tasks": 12,
+      "solved": 5,
+      "pass_rate": 0.4166666666666667,
+      "first_failed": 7,
+      "recovered": 0,
+      "recovery_rate": 0.0,
+      "steps": 43,
+      "usage": {
+        "input": 0,
+        "cached": 0,
+        "output": 0
+      },
+      "tokens_per_solve": 0.0,
+      "latency_ns": 520919499
+    }
+  ],
+  "sha256": "36640349f62d2caa824469cdfa1668c0f89683edc88d8dab2203f7b8c654c556"
+}
